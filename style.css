@@ -1,0 +1,21 @@
+.style{
+    color: red;
+    list-style-type: square;
+}
+ul{
+    background-color: aqua;
+    padding:10px;
+    display: flex;
+    flex-direction: column;
+
+}
+ul>li>input{
+    border: solid 3px white;
+    border-radius: 5px;
+    background-color: aqua;
+}
+.buttons{
+    align-self: flex-end;
+    background-color: red;
+    color:white
+}
